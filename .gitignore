@@ -11,10 +11,11 @@ out/
 .cache/
 *.tsbuildinfo
 
-# Environment variables
+# Environment variables & private server config
 .env
 .env.local
 .env.*.local
+config/mail.php
 
 # Logs
 logs/

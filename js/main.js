@@ -22,7 +22,7 @@
     const normalized = theme === 'light' ? 'light' : 'dark';
     document.documentElement.setAttribute('data-theme', normalized);
     if (themeColorMeta) {
-      themeColorMeta.setAttribute('content', normalized === 'light' ? '#f5f7fb' : '#080d1e');
+      themeColorMeta.setAttribute('content', normalized === 'light' ? '#f5f2eb' : '#0b0b0b');
     }
     if (themeToggleBtn) {
       const nextLabel = normalized === 'light' ? 'Switch to dark mode' : 'Switch to light mode';
@@ -169,14 +169,14 @@
       const isLight = getActiveTheme() === 'light';
       const waveConfigs = isLight
         ? [
-            { amp: 24, freq: 0.0085, speed: 0.018, yRatio: 0.64, color: 'rgba(22, 52, 130, 0.16)', width: 1.5 },
-            { amp: 16, freq: 0.0125, speed: -0.014, yRatio: 0.68, color: 'rgba(196, 130, 0, 0.22)', width: 1.3 },
-            { amp: 30, freq: 0.006, speed: 0.010, yRatio: 0.73, color: 'rgba(209, 32, 47, 0.13)', width: 1 }
+            { amp: 18, freq: 0.0075, speed: 0.015, yRatio: 0.72, color: 'rgba(184, 32, 42, 0.16)', width: 1.2 },
+            { amp: 12, freq: 0.0115, speed: -0.012, yRatio: 0.76, color: 'rgba(168, 114, 18, 0.18)', width: 1.0 },
+            { amp: 22, freq: 0.0055, speed: 0.009, yRatio: 0.80, color: 'rgba(40, 38, 35, 0.09)', width: 1.0 }
           ]
         : [
-            { amp: 24, freq: 0.0085, speed: 0.018, yRatio: 0.64, color: 'rgba(232, 30, 43, 0.24)', width: 1.5 },
-            { amp: 16, freq: 0.0125, speed: -0.014, yRatio: 0.68, color: 'rgba(251, 191, 36, 0.22)', width: 1.2 },
-            { amp: 30, freq: 0.006, speed: 0.010, yRatio: 0.73, color: 'rgba(72, 130, 246, 0.18)', width: 1 }
+            { amp: 18, freq: 0.0075, speed: 0.015, yRatio: 0.72, color: 'rgba(232, 30, 43, 0.22)', width: 1.2 },
+            { amp: 12, freq: 0.0115, speed: -0.012, yRatio: 0.76, color: 'rgba(244, 188, 52, 0.18)', width: 1.0 },
+            { amp: 22, freq: 0.0055, speed: 0.009, yRatio: 0.80, color: 'rgba(255, 255, 255, 0.08)', width: 1.0 }
           ];
 
       for (const w of waveConfigs) {
@@ -432,27 +432,195 @@
   });
 
   const briefForm = document.getElementById('briefForm');
+  const briefStartedAt = document.getElementById('briefStartedAt');
+  const briefStatus = document.getElementById('briefStatus');
+  const briefSubmitBtn = document.getElementById('briefSubmitBtn');
+
+  if (briefStartedAt) {
+    briefStartedAt.value = String(Date.now());
+  }
+
   if (briefForm) {
-    briefForm.addEventListener('submit', (e) => {
+    let isSubmitting = false;
+
+    const fieldMap = {
+      service: document.getElementById('briefService'),
+      name: document.getElementById('briefName'),
+      email: document.getElementById('briefEmail'),
+      phone: document.getElementById('briefPhone'),
+      message: document.getElementById('briefMessage')
+    };
+
+    function setFieldError(key, msg) {
+      const input = fieldMap[key];
+      const errEl = document.getElementById(`err-${key}`);
+      if (input) {
+        if (msg) input.setAttribute('aria-invalid', 'true');
+        else input.removeAttribute('aria-invalid');
+      }
+      if (errEl) {
+        errEl.textContent = msg || '';
+        errEl.hidden = !msg;
+      }
+    }
+
+    function clearAllErrors() {
+      Object.keys(fieldMap).forEach((key) => setFieldError(key, ''));
+      if (briefStatus) {
+        briefStatus.hidden = true;
+        briefStatus.textContent = '';
+        briefStatus.className = 'form-status';
+      }
+    }
+
+    function setStatus(type, msg) {
+      if (!briefStatus) return;
+      briefStatus.textContent = msg;
+      briefStatus.className = `form-status ${type === 'success' ? 'is-success' : 'is-error'}`;
+      briefStatus.hidden = false;
+    }
+
+    function setLoading(loading) {
+      isSubmitting = loading;
+      if (!briefSubmitBtn) return;
+      briefSubmitBtn.disabled = loading;
+      briefSubmitBtn.setAttribute('aria-busy', String(loading));
+      const spinner = briefSubmitBtn.querySelector('.btn-spinner');
+      const label = briefSubmitBtn.querySelector('.btn-label');
+      if (spinner) spinner.hidden = !loading;
+      if (label) label.textContent = loading ? 'Sending Inquiry...' : 'Send Inquiry';
+    }
+
+    function validateFields(values) {
+      const errors = {};
+      if (!values.service) {
+        errors.service = 'Please select an advertising service.';
+      }
+      if (values.name.length < 2 || values.name.length > 80) {
+        errors.name = 'Please enter your name or company (2–80 characters).';
+      }
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(values.email) || values.email.length > 120) {
+        errors.email = 'Please enter a valid email address.';
+      }
+      const phoneDigits = values.phone.replace(/\D+/g, '');
+      if (!/^\+?[0-9\s\-().]{7,25}$/.test(values.phone) || phoneDigits.length < 7) {
+        errors.phone = 'Please enter a valid phone number.';
+      }
+      if (values.message.length < 10 || values.message.length > 1500) {
+        errors.message = 'Please share campaign details (10–1,500 characters).';
+      }
+      return errors;
+    }
+
+    Object.entries(fieldMap).forEach(([key, input]) => {
+      if (!input) return;
+      input.addEventListener('input', () => setFieldError(key, ''));
+      input.addEventListener('change', () => setFieldError(key, ''));
+    });
+
+    briefForm.addEventListener('submit', async (e) => {
       e.preventDefault();
-      const service = (document.getElementById('briefService')?.value || '').trim();
-      const name = (document.getElementById('briefName')?.value || '').trim();
-      const contact = (document.getElementById('briefPhone')?.value || '').trim();
-      const message = (document.getElementById('briefMessage')?.value || '').trim();
+      if (isSubmitting) return;
 
-      const subject = `MoMedia Inquiry — ${service} (${name || 'Brand Partner'})`;
-      const bodyLines = [
-        `Service: ${service}`,
-        `Name / Brand: ${name}`,
-        contact ? `Contact: ${contact}` : null,
-        '',
-        'Campaign Goals:',
-        message
-      ].filter((line) => line !== null);
+      clearAllErrors();
 
-      const mailtoUrl = `mailto:momediaplc@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(bodyLines.join('\n'))}`;
-      window.location.href = mailtoUrl;
-      showToast('Opening your email client for momediaplc@gmail.com');
+      const payload = {
+        service: (fieldMap.service?.value || '').trim(),
+        name: (fieldMap.name?.value || '').trim(),
+        email: (fieldMap.email?.value || '').trim(),
+        phone: (fieldMap.phone?.value || '').trim(),
+        message: (fieldMap.message?.value || '').trim(),
+        website: (document.getElementById('briefWebsite')?.value || '').trim(),
+        form_started_at: Number(briefStartedAt?.value || 0)
+      };
+
+      const errors = validateFields(payload);
+      const errorKeys = Object.keys(errors);
+      if (errorKeys.length > 0) {
+        errorKeys.forEach((key) => setFieldError(key, errors[key]));
+        setStatus('error', 'Please review the highlighted fields before sending your inquiry.');
+        fieldMap[errorKeys[0]]?.focus();
+        return;
+      }
+
+      setLoading(true);
+      const controller = new AbortController();
+      const timeoutId = setTimeout(() => controller.abort(), 20000);
+
+      try {
+        if (window.location.protocol === 'file:') {
+          setStatus(
+            'error',
+            'Local preview notice: direct file:// pages cannot submit to api/send-inquiry.php. Test on a PHP server (php -S) or Yegara cPanel hosting, or contact +251 905 199 951.'
+          );
+          return;
+        }
+
+        const endpoint = briefForm.getAttribute('action') || 'api/send-inquiry.php';
+        const response = await fetch(endpoint, {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'Accept': 'application/json'
+          },
+          body: JSON.stringify(payload),
+          signal: controller.signal
+        });
+
+        const contentType = (response.headers.get('content-type') || '').toLowerCase();
+        const rawText = await response.text();
+        let data = null;
+
+        if (rawText && !rawText.trimStart().startsWith('<?php')) {
+          try {
+            data = JSON.parse(rawText);
+          } catch {
+            data = null;
+          }
+        }
+
+        const isStaticServerFailure =
+          !contentType.includes('application/json') &&
+          (response.status === 501 || response.status === 405 || response.status === 404 || rawText.trimStart().startsWith('<?php'));
+
+        if (isStaticServerFailure) {
+          const isLocalHost = ['localhost', '127.0.0.1', '[::1]'].includes(window.location.hostname);
+          const diagMsg = isLocalHost
+            ? `Local server notice (HTTP ${response.status}): a static server (such as python -m http.server) cannot execute PHP. Run with PHP (php -S) or deploy to Yegara cPanel so api/send-inquiry.php can deliver to momediaplc@gmail.com.`
+            : 'The inquiry service is temporarily unavailable. Please try again or reach us at +251 905 199 951 or @MoMedia_Addisshow on Telegram.';
+          setStatus('error', diagMsg);
+          return;
+        }
+
+        if (!response.ok || !data || data.ok !== true) {
+          if (data?.field && fieldMap[data.field]) {
+            setFieldError(data.field, data.error || 'Please check this field.');
+            fieldMap[data.field].focus();
+          }
+          const errMsg = data?.error || 'Delivery failed. Please try again or contact us at +251 905 199 951.';
+          setStatus('error', errMsg);
+          return;
+        }
+
+        const preservedService = payload.service;
+        briefForm.reset();
+        if (fieldMap.service && preservedService) {
+          fieldMap.service.value = preservedService;
+        }
+        if (briefStartedAt) {
+          briefStartedAt.value = String(Date.now());
+        }
+        setStatus('success', data.message || 'Your advertising inquiry has been sent to MoMedia PLC. We will respond shortly.');
+        showToast('Inquiry sent to MoMedia PLC');
+      } catch (err) {
+        const timeoutMsg = err?.name === 'AbortError'
+          ? 'The request timed out. Please try again or reach us at +251 905 199 951.'
+          : 'Unable to reach the inquiry server. On local development, make sure a PHP server is running, or contact +251 905 199 951.';
+        setStatus('error', timeoutMsg);
+      } finally {
+        clearTimeout(timeoutId);
+        setLoading(false);
+      }
     });
   }
 })();
