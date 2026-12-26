@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="MoMedia PLC mark">
+  <!-- Broadcast signal arcs inspired by the MoMedia PLC geometric mark -->
+  <path d="M22 15C27.5 10.5 36.5 10.5 42 15" stroke="#fbbf24" stroke-width="2.75" stroke-linecap="round"/>
+  <path d="M25.5 20.5C29.2 17.5 34.8 17.5 38.5 20.5" stroke="#e81e2b" stroke-width="2.75" stroke-linecap="round"/>
+  <circle cx="32" cy="24.5" r="2.2" fill="#fbbf24"/>
+  <!-- Faceted geometric M -->
+  <path d="M10 52V24L22 36L32 45L42 36L54 24V52H45.5V39L32 51.5L18.5 39V52H10Z" fill="#fafafa"/>
+  <path d="M10 24L18.5 39V52H10V24Z" fill="#ffffff" fill-opacity="0.16"/>
+  <path d="M54 24L45.5 39V52H54V24Z" fill="#e81e2b" fill-opacity="0.88"/>
+  <path d="M22 36L32 45L32 51.5L18.5 39L22 36Z" fill="#fbbf24" fill-opacity="0.9"/>
+</svg>

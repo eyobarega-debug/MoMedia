@@ -1,15 +1,20 @@
-# MoMedia
+# MoMedia PLC — Official Website
 
-Website repository for **MoMedia**, a professional branding, marketing, and advertising agency.
+Official website for **MoMedia PLC**, a branding, marketing, and advertising agency in Addis Ababa presenting **The Addis Show** on Arada FM 95.1.
 
-## Planned Website Scope
+## Project Structure
 
-- MoMedia company profile
-- Branding and advertising services
-- Relationship with Addis Show
-- Addis Show radio programs and descriptions
-- Portfolio and company contact information
+- `index.html` — Semantic single-page agency and broadcast showcase (`Hero`, `About`, `Services`, `The Addis Show`, `Partners & Sponsors`, `SMS 9040`, `Contact`).
+- `styles.css` — Design system using the Addis Show OKLch color palette (`--bg`, `--surface`, `--red`, `--gold`) with custom MoMedia studio typography (`Syne`, `Barlow Condensed`, `DM Sans`), responsive breakpoints, and `prefers-reduced-motion` support.
+- `js/main.js` — Lightweight vanilla JS controller for the hero broadcast wave canvas, scroll progress, intersection reveals, verified counters, service explorer, programme filters, clipboard copy, and campaign inquiry composer.
+- `assets/images/` — Verified MoMedia vector marks (`momedia-mark.svg`, `favicon.svg`) and Addis Show / Awash Bank visual assets.
 
-## Status
+## Local Preview
 
-Repository prepared and awaiting design reference before starting website design and implementation.
+Serve the directory with any static HTTP server:
+
+```bash
+python -m http.server 8080
+```
+
+Then open `http://localhost:8080`.

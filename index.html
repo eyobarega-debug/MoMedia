@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MoMedia PLC — Branding, Media &amp; Advertising Agency | Addis Ababa</title>
+  <meta name="description" content="MoMedia PLC is a branding, marketing, and advertising agency in Addis Ababa presenting The Addis Show on Arada FM 95.1. Radio advertising, event activations, video production, and brand campaigns.">
+  <meta name="theme-color" id="themeColorMeta" content="#080d1e">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('momedia-theme');
+        var sysLight = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
+        var theme = saved === 'light' || saved === 'dark' ? saved : (sysLight ? 'light' : 'dark');
+        document.documentElement.setAttribute('data-theme', theme);
+        var meta = document.getElementById('themeColorMeta');
+        if (meta) meta.setAttribute('content', theme === 'light' ? '#f5f7fb' : '#080d1e');
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="MoMedia PLC — Branding, Media &amp; Advertising Agency">
+  <meta property="og:description" content="A new voice for Addis. MoMedia PLC delivers radio advertising, event activations, video &amp; social media coverage, and branding — presenting The Addis Show on Arada FM 95.1.">
+  <meta property="og:site_name" content="MoMedia PLC">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="MoMedia PLC — Branding, Media &amp; Advertising Agency">
+  <meta name="twitter:description" content="Branding, marketing, and advertising agency in Addis Ababa. Presenting The Addis Show on Arada FM 95.1.">
+
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- STICKY NAVIGATION -->
+  <header class="site-header" id="siteHeader">
+    <div class="wrap nav-inner">
+      <a class="brand-lockup" href="#hero" aria-label="MoMedia PLC Home">
+        <svg class="brand-mark" viewBox="0 0 64 64" fill="none" aria-hidden="true" width="40" height="40">
+          <path class="mark-arc-outer" d="M22 15C27.5 10.5 36.5 10.5 42 15" stroke-width="2.75" stroke-linecap="round"/>
+          <path class="mark-arc-inner" d="M25.5 20.5C29.2 17.5 34.8 17.5 38.5 20.5" stroke-width="2.75" stroke-linecap="round"/>
+          <circle class="mark-dot" cx="32" cy="24.5" r="2.2"/>
+          <path class="mark-m" d="M10 52V24L22 36L32 45L42 36L54 24V52H45.5V39L32 51.5L18.5 39V52H10Z"/>
+          <path class="mark-facet-left" d="M10 24L18.5 39V52H10V24Z"/>
+          <path class="mark-facet-right" d="M54 24L45.5 39V52H54V24Z"/>
+          <path class="mark-facet-gold" d="M22 36L32 45L32 51.5L18.5 39L22 36Z"/>
+        </svg>
+        <span class="brand-text">
+          <strong>MO MEDIA <span class="brand-plc">PLC</span></strong>
+          <small>BRANDING · MEDIA · ADVERTISING</small>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#about">About</a></li>
+          <li><a class="nav-link" href="#services">Services</a></li>
+          <li><a class="nav-link" href="#addis-show">The Addis Show</a></li>
+          <li><a class="nav-link" href="#partners">Partners</a></li>
+          <li><a class="nav-link" href="#sms-9040">SMS 9040</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <span class="freq-pill" aria-label="Broadcasting on Arada FM 95.1">
+          <span class="live-dot" aria-hidden="true"></span>
+          <span>ARADA FM 95.1</span>
+        </span>
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light mode" title="Toggle light and dark mode">
+          <span class="theme-toggle-track" aria-hidden="true">
+            <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none">
+              <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2"/>
+              <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+            <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+        </button>
+        <a class="btn btn-primary btn-sm nav-cta" href="#contact">Advertise With Us</a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <svg class="icon-open" width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <svg class="icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- MOBILE NAVIGATION DRAWER -->
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <div class="wrap drawer-inner">
+        <ul class="drawer-links">
+          <li><a href="#about">About MoMedia</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#addis-show">The Addis Show</a></li>
+          <li><a href="#partners">Partners &amp; Sponsors</a></li>
+          <li><a href="#sms-9040">SMS 9040</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="drawer-footer">
+          <div class="drawer-meta">
+            <span>Arada FM 95.1</span>
+            <span>Kazanchis, OSAC Business, Addis Ababa</span>
+          </div>
+          <div class="drawer-ctas">
+            <a class="btn btn-primary" href="#contact">Advertise With Us</a>
+            <a class="btn btn-ghost" href="tel:+251905199951">Call +251 905 199 951</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 1. HERO SECTION -->
+    <section class="hero" id="hero">
+      <canvas class="hero-canvas" id="broadcastCanvas" aria-hidden="true"></canvas>
+      <div class="hero-grid-overlay" aria-hidden="true"></div>
+      <div class="hero-radial" aria-hidden="true"></div>
+
+      <div class="wrap hero-layout">
+        <div class="hero-copy">
+          <div class="hero-eyebrow reveal-hero">
+            <span class="live-dot" aria-hidden="true"></span>
+            <span>MOMEDIA PLC · ADDIS ABABA · ARADA FM 95.1</span>
+          </div>
+
+          <h1 class="hero-title reveal-hero">
+            A NEW VOICE<br>
+            FOR <span class="accent-red">ADDIS</span>
+          </h1>
+
+          <p class="hero-disciplines reveal-hero">
+            BRANDING <i>/</i> MEDIA PRODUCTION <i>/</i> ADVERTISING
+          </p>
+
+          <p class="hero-lead reveal-hero">
+            MoMedia PLC is a branding, marketing, and advertising company. We bring you <strong>The Addis Show</strong> on Arada FM 95.1 — connecting brands and listeners through music, entertainment, culture, talk, and interviews.
+          </p>
+
+          <div class="hero-ctas reveal-hero">
+            <a class="btn btn-primary" href="#contact">
+              <span>Advertise With Us</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a class="btn btn-ghost" href="#addis-show">Explore Our Work</a>
+          </div>
+
+          <dl class="hero-telemetry reveal-hero">
+            <div class="telemetry-item">
+              <dt>BROADCAST FREQUENCY</dt>
+              <dd>ARADA FM <span class="accent-gold" data-counter="95.1" data-decimals="1">95.1</span></dd>
+            </div>
+            <div class="telemetry-item">
+              <dt>FLAGSHIP LINEUP</dt>
+              <dd><span data-counter="5">5</span> SHOWS WEEKLY</dd>
+            </div>
+            <div class="telemetry-item">
+              <dt>LISTENER INTERACTION</dt>
+              <dd>SMS <span class="accent-gold" data-counter="9040" data-plain="true">9040</span></dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-stage reveal-hero" data-parallax="0.06">
+          <div class="stage-frame">
+            <div class="stage-topbar">
+              <span class="stage-label">PRESENTED BY MOMEDIA PLC</span>
+              <span class="eq-bars" aria-hidden="true">
+                <i></i><i></i><i></i><i></i><i></i><i></i>
+              </span>
+            </div>
+
+            <div class="stage-visual">
+              <div class="signal-rings" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <img
+                class="stage-logo"
+                src="assets/images/addis-show-logo.png"
+                alt="The Addis Show logo — addisshow.com.et"
+                width="420"
+                height="420"
+                fetchpriority="high"
+                decoding="async"
+              >
+            </div>
+
+            <div class="stage-footer">
+              <div class="stage-tags">
+                <span>Music</span>
+                <span>Entertainment</span>
+                <span>Culture</span>
+                <span>Talk &amp; Interviews</span>
+              </div>
+              <a class="stage-ext" href="https://addisshow.com.et" target="_blank" rel="noopener noreferrer">
+                <span>addisshow.com.et</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT MOMEDIA -->
+    <section class="section about-section" id="about">
+      <div class="wrap">
+        <div class="section-header" data-reveal>
+          <span class="kicker">01 / ABOUT MOMEDIA PLC</span>
+          <h2 class="section-title">WHERE BRAND STRATEGY<br>MEETS <span class="accent-red">LIVE BROADCAST</span></h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-editorial" data-reveal>
+            <p class="about-statement">
+              MoMedia PLC is an Ethiopian branding, marketing, and advertising agency based in Addis Ababa, built to help brands speak directly to audiences with clarity and cultural resonance.
+            </p>
+            <p class="about-body">
+              Across on-air radio spots, sponsored segments, live event activations, and digital video and social media coverage, we design campaigns that bridge strategic brand positioning with real-time audience engagement.
+            </p>
+            <p class="about-body">
+              As the company behind <strong>The Addis Show</strong> on Arada FM 95.1, MoMedia PLC produces and presents five distinct radio programmes spanning weekday drive-time talk, nightly music countdowns, cultural travel storytelling, weekend mixes, and overnight nonstop music.
+            </p>
+            <div class="about-actions">
+              <a class="btn btn-gold-ghost" href="#services">View Agency Services</a>
+            </div>
+          </div>
+
+          <div class="about-dossier" data-reveal data-delay="120">
+            <div class="dossier-row">
+              <span class="dossier-idx">A1</span>
+              <div class="dossier-content">
+                <h3>Agency Identity</h3>
+                <p>MoMedia PLC — professional branding, marketing, and advertising studio in Addis Ababa.</p>
+              </div>
+            </div>
+            <div class="dossier-row">
+              <span class="dossier-idx">A2</span>
+              <div class="dossier-content">
+                <h3>Broadcast Flagship</h3>
+                <p>Producer and presenter of The Addis Show on Arada FM 95.1 across five scheduled programmes.</p>
+              </div>
+            </div>
+            <div class="dossier-row">
+              <span class="dossier-idx">A3</span>
+              <div class="dossier-content">
+                <h3>Integrated Channels</h3>
+                <p>Radio advertising, face-to-face event activations, and multi-platform coverage across YouTube, TikTok, Telegram, and Facebook.</p>
+              </div>
+            </div>
+            <div class="dossier-row">
+              <span class="dossier-idx">A4</span>
+              <div class="dossier-content">
+                <h3>Headquarters</h3>
+                <p>Kazanchis, OSAC Business, Addis Ababa, Ethiopia.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SERVICES -->
+    <section class="section services-section" id="services">
+      <div class="wrap">
+        <div class="section-head-row" data-reveal>
+          <div>
+            <span class="kicker">02 / WHAT WE DO</span>
+            <h2 class="section-title">AGENCY <span class="accent-red">SERVICES</span></h2>
+          </div>
+          <p class="section-summary">
+            Four focused disciplines designed to put your brand in front of engaged listeners and digital audiences across Ethiopia.
+          </p>
+        </div>
+
+        <div class="services-grid" id="servicesGrid" role="list">
+          <article class="service-card is-active" role="listitem" tabindex="0" data-service="radio" data-reveal>
+            <div class="service-top">
+              <span class="service-num">01</span>
+              <div class="service-icon" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+                  <path d="M12 15a3 3 0 0 0 3-3V6a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3Z" stroke="currentColor" stroke-width="1.8"/>
+                  <path d="M19 10v2a7 7 0 0 1-14 0v-2M12 19v3M8 22h8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                </svg>
+              </div>
+            </div>
+            <h3 class="service-title">Radio Advertising</h3>
+            <p class="service-short">On-air spots and sponsored segments.</p>
+            <p class="service-detail">
+              Direct brand placement during prime weekday, weekend, and nightly broadcasts on Arada FM 95.1 — from commercial spots to bespoke programme sponsorships.
+            </p>
+            <span class="service-tag">ARADA FM 95.1 · ON-AIR</span>
+          </article>
+
+          <article class="service-card" role="listitem" tabindex="0" data-service="events" data-reveal data-delay="80">
+            <div class="service-top">
+              <span class="service-num">02</span>
+              <div class="service-icon" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+                  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                  <circle cx="9" cy="7" r="4" stroke="currentColor" stroke-width="1.8"/>
+                  <path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                </svg>
+              </div>
+            </div>
+            <h3 class="service-title">Event Activations</h3>
+            <p class="service-short">Bringing your brand face to face with listeners.</p>
+            <p class="service-detail">
+              Live, interactive brand experiences and public activations that connect companies directly with Addis Show listeners in person.
+            </p>
+            <span class="service-tag">EXPERIENTIAL · LIVE</span>
+          </article>
+
+          <article class="service-card" role="listitem" tabindex="0" data-service="video" data-reveal data-delay="160">
+            <div class="service-top">
+              <span class="service-num">03</span>
+              <div class="service-icon" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+                  <rect x="2" y="5" width="14" height="14" rx="2" stroke="currentColor" stroke-width="1.8"/>
+                  <path d="m16 10 6-3.5v11L16 14v-4Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+                </svg>
+              </div>
+            </div>
+            <h3 class="service-title">Video Production &amp; Social Media</h3>
+            <p class="service-short">Coverage across YouTube, TikTok, Telegram and Facebook.</p>
+            <p class="service-detail">
+              Multi-platform visual production and social distribution capturing studio sessions, brand stories, and live moments for digital audiences.
+            </p>
+            <span class="service-tag">YOUTUBE · TIKTOK · TELEGRAM · FACEBOOK</span>
+          </article>
+
+          <article class="service-card" role="listitem" tabindex="0" data-service="branding" data-reveal data-delay="240">
+            <div class="service-top">
+              <span class="service-num">04</span>
+              <div class="service-icon" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+                  <path d="M12 3 3 8l9 5 9-5-9-5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+                  <path d="m3 13 9 5 9-5M3 18l9 5 9-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+            </div>
+            <h3 class="service-title">Branding &amp; Advertising</h3>
+            <p class="service-short">Strategic identity, marketing, and creative campaigns.</p>
+            <p class="service-detail">
+              Cohesive creative direction, campaign messaging, and integrated media strategies built to elevate commercial brands in Addis Ababa and beyond.
+            </p>
+            <span class="service-tag">STRATEGY · CREATIVE</span>
+          </article>
+        </div>
+
+        <div class="service-spotlight" id="serviceSpotlight" data-reveal>
+          <div class="spotlight-copy">
+            <span class="kicker">SELECTED DISCIPLINE</span>
+            <p id="spotlightText">
+              <strong>Radio Advertising:</strong> On-air spots and sponsored segments across The Addis Show's five weekly broadcasts on Arada FM 95.1.
+            </p>
+          </div>
+          <a class="btn btn-primary btn-sm" href="#contact" id="spotlightCta">Inquire About Radio Advertising</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. THE ADDIS SHOW -->
+    <section class="section show-section" id="addis-show">
+      <div class="wrap">
+        <div class="addis-banner" data-reveal>
+          <div class="addis-banner-copy">
+            <span class="kicker">03 / FLAGSHIP MEDIA PROPERTY</span>
+            <h2 class="section-title">THE <span class="accent-red">ADDIS</span> SHOW</h2>
+            <p class="addis-banner-lead">
+              Presented by <strong>MoMedia PLC</strong> on <strong>Arada FM 95.1</strong> — five signature programmes uniting music, entertainment, culture, talk, and interviews throughout the week.
+            </p>
+          </div>
+          <div class="addis-banner-action">
+            <a class="btn btn-primary" href="https://addisshow.com.et" target="_blank" rel="noopener noreferrer">
+              <span>Visit The Addis Show Website</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="schedule-controls" data-reveal>
+          <div class="filter-tabs" id="showFilters" role="tablist" aria-label="Filter Addis Show programmes">
+            <button class="filter-chip is-active" type="button" role="tab" aria-selected="true" data-filter="all">All Programmes (5)</button>
+            <button class="filter-chip" type="button" role="tab" aria-selected="false" data-filter="weekday">Weekdays</button>
+            <button class="filter-chip" type="button" role="tab" aria-selected="false" data-filter="weekend">Weekend</button>
+            <button class="filter-chip" type="button" role="tab" aria-selected="false" data-filter="overnight">Overnight</button>
+          </div>
+          <span class="schedule-station">ARADA FM 95.1 · WEEKLY LINEUP</span>
+        </div>
+
+        <div class="programmes-grid" id="programmesGrid">
+          <article class="prog-card prog-flagship" data-category="weekday" data-reveal>
+            <div class="prog-media">
+              <img src="assets/images/show-addis-show.png" alt="The Addis Show programme artwork" loading="lazy" decoding="async">
+            </div>
+            <div class="prog-body">
+              <span class="prog-badge">FLAGSHIP DRIVE-TIME</span>
+              <div class="prog-meta">
+                <span class="prog-time">Monday to Friday · 7–9 PM</span>
+                <span class="prog-hosts">Amen and Zelalem</span>
+              </div>
+              <h3 class="prog-title">The Addis Show</h3>
+              <p class="prog-desc">
+                The flagship weekday broadcast on Arada FM 95.1 bringing together music, entertainment, culture, lively talk, and guest interviews.
+              </p>
+            </div>
+          </article>
+
+          <article class="prog-card prog-hot9" data-category="weekday weekend" data-reveal data-delay="60">
+            <div class="prog-media">
+              <img src="assets/images/show-hot9.png" alt="Hot 9 at 9 programme artwork" loading="lazy" decoding="async">
+            </div>
+            <div class="prog-body">
+              <span class="prog-badge">NIGHTLY COUNTDOWN</span>
+              <div class="prog-meta">
+                <span class="prog-time">Nightly · 9–10 PM</span>
+                <span class="prog-hosts">Gedion</span>
+              </div>
+              <h3 class="prog-title">Hot 9 at 9</h3>
+              <p class="prog-desc">
+                Nightly music countdown and interactive listener hour featuring requested tracks and audience engagement at 9 PM.
+              </p>
+            </div>
+          </article>
+
+          <article class="prog-card prog-destinations" data-category="weekend" data-reveal data-delay="120">
+            <div class="prog-media">
+              <img src="assets/images/show-destinations.jpg" alt="Addis Destinations programme artwork" loading="lazy" decoding="async">
+            </div>
+            <div class="prog-body">
+              <span class="prog-badge">SPONSORED BY AWASH BANK</span>
+              <div class="prog-meta">
+                <span class="prog-time">Saturday · 11 AM–1 PM</span>
+                <span class="prog-hosts">Amen, Nigus and Selamawit</span>
+              </div>
+              <h3 class="prog-title">Addis Destinations</h3>
+              <p class="prog-desc">
+                Saturday morning cultural and travel programme spotlighting Ethiopian heritage, places, and stories — title sponsored by Awash Bank.
+              </p>
+            </div>
+          </article>
+
+          <article class="prog-card prog-weekend" data-category="weekend" data-reveal data-delay="180">
+            <div class="prog-media">
+              <img src="assets/images/show-weekend-mix.jpg" alt="Weekend Mix programme artwork" loading="lazy" decoding="async">
+            </div>
+            <div class="prog-body">
+              <span class="prog-badge">SATURDAY NIGHT MIX</span>
+              <div class="prog-meta">
+                <span class="prog-time">Saturday · 8–10 PM</span>
+                <span class="prog-hosts">Melkamu</span>
+              </div>
+              <h3 class="prog-title">Weekend Mix</h3>
+              <p class="prog-desc">
+                Saturday night energy hosted by Melkamu — curated hits, listener interaction, and weekend entertainment.
+              </p>
+            </div>
+          </article>
+
+          <article class="prog-card prog-nonstop" data-category="overnight" data-reveal data-delay="240">
+            <div class="prog-media">
+              <img src="assets/images/show-nonstop.png" alt="Addis Show Nonstop programme artwork" loading="lazy" decoding="async">
+            </div>
+            <div class="prog-body">
+              <span class="prog-badge">MUSIC ONLY</span>
+              <div class="prog-meta">
+                <span class="prog-time">Overnight · 10 PM–12 AM</span>
+                <span class="prog-hosts">Music only</span>
+              </div>
+              <h3 class="prog-title">Addis Show Nonstop</h3>
+              <p class="prog-desc">
+                Uninterrupted late-night music programming running overnight from 10 PM to 12 AM — pure sound, zero talk.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. PARTNERS AND SPONSORS -->
+    <section class="section partners-section" id="partners">
+      <div class="wrap">
+        <div class="section-head-row" data-reveal>
+          <div>
+            <span class="kicker">04 / OUR PARTNERS</span>
+            <h2 class="section-title">PARTNERS &amp; <span class="accent-gold">SPONSORS</span></h2>
+          </div>
+          <p class="section-summary">
+            The Addis Show, presented by MoMedia PLC, works with multiple companies.
+          </p>
+        </div>
+
+        <div class="partners-grid">
+          <article class="partner-card" data-reveal>
+            <div class="partner-emblem partner-emblem-light">
+              <img src="assets/images/awash-bank-logo.png" alt="Awash Bank — Nurturing Like The River" loading="lazy" decoding="async">
+            </div>
+            <div class="partner-info">
+              <span class="partner-role">TITLE SPONSOR</span>
+              <h3>Awash Bank</h3>
+              <p>Title sponsor of Addis Show Destinations.</p>
+            </div>
+          </article>
+
+          <article class="partner-card" data-reveal data-delay="120">
+            <div class="partner-emblem partner-emblem-mono" aria-hidden="true">
+              <span class="monogram">WB</span>
+              <span class="monogram-sub">WEGAGEN BANK</span>
+            </div>
+            <div class="partner-info">
+              <span class="partner-role">PROGRAMME PARTNER</span>
+              <h3>Wegagen Bank</h3>
+              <p>Partner for Addis Show World Banking Day.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. SMS 9040 PROMOTION -->
+    <section class="section sms-section" id="sms-9040">
+      <div class="wrap">
+        <div class="sms-panel" data-reveal>
+          <div class="sms-header">
+            <div class="sms-identity">
+              <span class="sms-pill">SMS SHORTCODE</span>
+              <h2 class="sms-title">WIN AND REQUEST ON <span class="accent-red">SMS 9040</span></h2>
+              <p class="sms-instruction">
+                Answer questions and request music by SMS to <strong>9040</strong>.
+              </p>
+            </div>
+            <div class="sms-actions">
+              <a class="btn btn-primary" href="sms:9040">Text 9040 Now</a>
+              <button class="btn btn-gold-ghost" type="button" id="copyShortcodeBtn" data-copy="9040">Copy 9040</button>
+            </div>
+          </div>
+
+          <div class="prize-grid">
+            <div class="prize-card" data-reveal>
+              <span class="prize-tier">DAILY PRIZE</span>
+              <strong class="prize-value"><span data-counter="1000">1,000</span> <small>birr</small></strong>
+              <span class="prize-note">Answer on-air questions via SMS 9040</span>
+            </div>
+
+            <div class="prize-card" data-reveal data-delay="80">
+              <span class="prize-tier">WEEKLY PRIZE</span>
+              <strong class="prize-value"><span data-counter="10000">10,000</span> <small>birr</small></strong>
+              <span class="prize-note">Weekly audience draw participation</span>
+            </div>
+
+            <div class="prize-card prize-card-featured" data-reveal data-delay="160">
+              <span class="prize-tier">MONTHLY PRIZE</span>
+              <strong class="prize-value"><span data-counter="100000">100,000</span> <small>birr</small></strong>
+              <span class="prize-note">Grand monthly SMS 9040 reward</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. CONTACT SECTION -->
+    <section class="section contact-section" id="contact">
+      <div class="wrap">
+        <div class="section-header" data-reveal>
+          <span class="kicker">05 / TALK TO US</span>
+          <h2 class="section-title">ADVERTISE WITH <span class="accent-red">MOMEDIA PLC</span></h2>
+          <p class="section-summary">
+            Connect directly with our team for radio advertising, event activations, video &amp; social media coverage, and brand partnerships.
+          </p>
+        </div>
+
+        <div class="contact-layout">
+          <div class="contact-cards" data-reveal>
+            <div class="contact-card">
+              <div class="contact-card-head">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+                <span class="contact-label">PHONE</span>
+                <button class="copy-chip" type="button" data-copy="+251 905 199 951" aria-label="Copy phone number">Copy</button>
+              </div>
+              <a class="contact-value" href="tel:+251905199951">+251 905 199 951</a>
+              <span class="contact-hint">Click to call our office directly</span>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-card-head">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                    <rect x="2" y="4" width="20" height="16" rx="2.5" stroke="currentColor" stroke-width="1.8"/>
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                  </svg>
+                </span>
+                <span class="contact-label">EMAIL</span>
+                <button class="copy-chip" type="button" data-copy="momediaplc@gmail.com" aria-label="Copy email address">Copy</button>
+              </div>
+              <a class="contact-value" href="mailto:momediaplc@gmail.com">momediaplc@gmail.com</a>
+              <span class="contact-hint">Click to send an email inquiry</span>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-card-head">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M21.9 4.4 18.6 20c-.2 1.1-.9 1.4-1.8.9l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1L18 6.6c.4-.4-.1-.6-.6-.2L5.9 13.6l-4.9-1.5c-1.1-.3-1.1-1.1.2-1.6L20.4 2.9c.9-.3 1.7.2 1.5 1.5Z"/>
+                  </svg>
+                </span>
+                <span class="contact-label">TELEGRAM</span>
+              </div>
+              <a class="contact-value" href="https://t.me/MoMedia_Addisshow" target="_blank" rel="noopener noreferrer">@MoMedia_Addisshow</a>
+              <span class="contact-hint">Message our team directly on Telegram</span>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-card-head">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                    <path d="M12 21s-7-5.35-7-11a7 7 0 1 1 14 0c0 5.65-7 11-7 11Z" stroke="currentColor" stroke-width="1.8"/>
+                    <circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="1.8"/>
+                  </svg>
+                </span>
+                <span class="contact-label">LOCATION</span>
+              </div>
+              <p class="contact-value contact-static">Kazanchis, OSAC Business</p>
+              <span class="contact-hint">Addis Ababa, Ethiopia</span>
+            </div>
+          </div>
+
+          <form class="brief-composer" id="briefForm" data-reveal data-delay="120">
+            <div class="composer-head">
+              <span class="kicker">CAMPAIGN BRIEF COMPOSER</span>
+              <h3>Prepare Your Advertising Inquiry</h3>
+              <p>Select a service and compose a message to launch directly in your email client or copy for Telegram.</p>
+            </div>
+
+            <div class="field-group">
+              <label for="briefService">Service of Interest</label>
+              <select id="briefService" name="service">
+                <option value="Radio Advertising">Radio Advertising</option>
+                <option value="Event Activations">Event Activations</option>
+                <option value="Video Production and Social Media">Video Production &amp; Social Media</option>
+                <option value="Branding and Advertising">Branding &amp; Advertising</option>
+                <option value="Addis Show Sponsorship">The Addis Show Sponsorship</option>
+              </select>
+            </div>
+
+            <div class="field-row">
+              <div class="field-group">
+                <label for="briefName">Your Name / Brand</label>
+                <input id="briefName" name="name" type="text" placeholder="Company or contact name" maxlength="80" required>
+              </div>
+              <div class="field-group">
+                <label for="briefPhone">Phone or Email</label>
+                <input id="briefPhone" name="contact" type="text" placeholder="+251 ... or email" maxlength="80">
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label for="briefMessage">Campaign Goals</label>
+              <textarea id="briefMessage" name="message" rows="4" placeholder="Tell us about your brand, preferred programme or campaign timeline..." maxlength="800" required></textarea>
+            </div>
+
+            <div class="composer-actions">
+              <button class="btn btn-primary" type="submit">Send via Email</button>
+              <a class="btn btn-gold-ghost" href="https://t.me/MoMedia_Addisshow" target="_blank" rel="noopener noreferrer">Message on Telegram</a>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <a class="brand-lockup" href="#hero">
+          <svg class="brand-mark" viewBox="0 0 64 64" fill="none" aria-hidden="true" width="36" height="36">
+            <path class="mark-arc-outer" d="M22 15C27.5 10.5 36.5 10.5 42 15" stroke-width="2.75" stroke-linecap="round"/>
+            <path class="mark-arc-inner" d="M25.5 20.5C29.2 17.5 34.8 17.5 38.5 20.5" stroke-width="2.75" stroke-linecap="round"/>
+            <circle class="mark-dot" cx="32" cy="24.5" r="2.2"/>
+            <path class="mark-m" d="M10 52V24L22 36L32 45L42 36L54 24V52H45.5V39L32 51.5L18.5 39V52H10Z"/>
+            <path class="mark-facet-left" d="M10 24L18.5 39V52H10V24Z"/>
+            <path class="mark-facet-right" d="M54 24L45.5 39V52H54V24Z"/>
+            <path class="mark-facet-gold" d="M22 36L32 45L32 51.5L18.5 39L22 36Z"/>
+          </svg>
+          <span class="brand-text">
+            <strong>MO MEDIA <span class="brand-plc">PLC</span></strong>
+            <small>BRANDING · MEDIA · ADVERTISING</small>
+          </span>
+        </a>
+        <p class="footer-bio">
+          A branding, marketing, and advertising agency in Addis Ababa, presenting The Addis Show on Arada FM 95.1.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#about">About MoMedia</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#addis-show">The Addis Show</a></li>
+          <li><a href="#partners">Partners</a></li>
+          <li><a href="#sms-9040">SMS 9040</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Flagship Broadcast</h4>
+        <ul>
+          <li><a href="https://addisshow.com.et" target="_blank" rel="noopener noreferrer">addisshow.com.et</a></li>
+          <li><a href="#addis-show">The Addis Show</a></li>
+          <li><a href="#addis-show">Hot 9 at 9</a></li>
+          <li><a href="#addis-show">Addis Destinations</a></li>
+          <li><a href="#addis-show">Weekend Mix &amp; Nonstop</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+251905199951">+251 905 199 951</a></li>
+          <li><a href="mailto:momediaplc@gmail.com">momediaplc@gmail.com</a></li>
+          <li><a href="https://t.me/MoMedia_Addisshow" target="_blank" rel="noopener noreferrer">Telegram: @MoMedia_Addisshow</a></li>
+          <li><span>Kazanchis, OSAC Business, Addis Ababa</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="wrap footer-bottom">
+      <p>© 2026 MoMedia PLC. All rights reserved.</p>
+      <p>Arada FM 95.1 · SMS 9040</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
